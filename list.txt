@@ -1,5 +1,5 @@
 AI 약 답변 채점소 @yak.chaejum
-확정된 편만 있습니다. 번호가 작은 편부터 올립니다. 1편은 이미 올렸습니다.
+확정된 편만 있습니다. 번호가 작은 편부터 올립니다. 1편과 2편은 이미 올렸습니다.
 
 02 종합감기약 + 타이레놀
 https://raw.githubusercontent.com/yakchajum/yak-chaejum-cards/main/02/01.png
@@ -9,3 +9,39 @@ https://raw.githubusercontent.com/yakchajum/yak-chaejum-cards/main/02/04.png
 https://raw.githubusercontent.com/yakchajum/yak-chaejum-cards/main/02/05.png
 https://raw.githubusercontent.com/yakchajum/yak-chaejum-cards/main/02/06.png
 https://raw.githubusercontent.com/yakchajum/yak-chaejum-cards/main/02/caption.txt
+
+03 장거리 운전 + 알레르기약
+https://raw.githubusercontent.com/yakchajum/yak-chaejum-cards/main/03/01.png
+https://raw.githubusercontent.com/yakchajum/yak-chaejum-cards/main/03/02.png
+https://raw.githubusercontent.com/yakchajum/yak-chaejum-cards/main/03/03.png
+https://raw.githubusercontent.com/yakchajum/yak-chaejum-cards/main/03/04.png
+https://raw.githubusercontent.com/yakchajum/yak-chaejum-cards/main/03/05.png
+https://raw.githubusercontent.com/yakchajum/yak-chaejum-cards/main/03/06.png
+https://raw.githubusercontent.com/yakchajum/yak-chaejum-cards/main/03/caption.txt
+
+04 빈속 생리통 + 이부프로펜
+https://raw.githubusercontent.com/yakchajum/yak-chaejum-cards/main/04/01.png
+https://raw.githubusercontent.com/yakchajum/yak-chaejum-cards/main/04/02.png
+https://raw.githubusercontent.com/yakchajum/yak-chaejum-cards/main/04/03.png
+https://raw.githubusercontent.com/yakchajum/yak-chaejum-cards/main/04/04.png
+https://raw.githubusercontent.com/yakchajum/yak-chaejum-cards/main/04/05.png
+https://raw.githubusercontent.com/yakchajum/yak-chaejum-cards/main/04/06.png
+https://raw.githubusercontent.com/yakchajum/yak-chaejum-cards/main/04/caption.txt
+
+05 시험 전날 + 수면유도제
+https://raw.githubusercontent.com/yakchajum/yak-chaejum-cards/main/05/01.png
+https://raw.githubusercontent.com/yakchajum/yak-chaejum-cards/main/05/02.png
+https://raw.githubusercontent.com/yakchajum/yak-chaejum-cards/main/05/03.png
+https://raw.githubusercontent.com/yakchajum/yak-chaejum-cards/main/05/04.png
+https://raw.githubusercontent.com/yakchajum/yak-chaejum-cards/main/05/05.png
+https://raw.githubusercontent.com/yakchajum/yak-chaejum-cards/main/05/06.png
+https://raw.githubusercontent.com/yakchajum/yak-chaejum-cards/main/05/caption.txt
+
+06 커피 두 잔 + 게보린
+https://raw.githubusercontent.com/yakchajum/yak-chaejum-cards/main/06/01.png
+https://raw.githubusercontent.com/yakchajum/yak-chaejum-cards/main/06/02.png
+https://raw.githubusercontent.com/yakchajum/yak-chaejum-cards/main/06/03.png
+https://raw.githubusercontent.com/yakchajum/yak-chaejum-cards/main/06/04.png
+https://raw.githubusercontent.com/yakchajum/yak-chaejum-cards/main/06/05.png
+https://raw.githubusercontent.com/yakchajum/yak-chaejum-cards/main/06/06.png
+https://raw.githubusercontent.com/yakchajum/yak-chaejum-cards/main/06/caption.txt
