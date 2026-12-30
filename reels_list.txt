@@ -1,0 +1,27 @@
+AI 약 답변 채점소 @yak.chaejum (릴스 목록)
+확정된 편만 있습니다. 번호가 작은 편부터 게시물과 함께 올립니다. 1~8편은 게시 완료, 9~12편은 예비입니다.
+
+08 우유 마신 뒤 + 변비약
+https://raw.githubusercontent.com/yakchajum/yak-chaejum-cards/main/reels/08/reel.mp4
+https://raw.githubusercontent.com/yakchajum/yak-chaejum-cards/main/reels/08/cover.png
+https://raw.githubusercontent.com/yakchajum/yak-chaejum-cards/main/reels/08/caption.txt
+
+09 면접 전날 + 우황청심원
+https://raw.githubusercontent.com/yakchajum/yak-chaejum-cards/main/reels/09/reel.mp4
+https://raw.githubusercontent.com/yakchajum/yak-chaejum-cards/main/reels/09/cover.png
+https://raw.githubusercontent.com/yakchajum/yak-chaejum-cards/main/reels/09/caption.txt
+
+10 아스피린 먹는 중 + 홍삼
+https://raw.githubusercontent.com/yakchajum/yak-chaejum-cards/main/reels/10/reel.mp4
+https://raw.githubusercontent.com/yakchajum/yak-chaejum-cards/main/reels/10/cover.png
+https://raw.githubusercontent.com/yakchajum/yak-chaejum-cards/main/reels/10/caption.txt
+
+11 파스 붙이고 + 진통제
+https://raw.githubusercontent.com/yakchajum/yak-chaejum-cards/main/reels/11/reel.mp4
+https://raw.githubusercontent.com/yakchajum/yak-chaejum-cards/main/reels/11/cover.png
+https://raw.githubusercontent.com/yakchajum/yak-chaejum-cards/main/reels/11/caption.txt
+
+12 혈압약 먹는 중 + 코감기약
+https://raw.githubusercontent.com/yakchajum/yak-chaejum-cards/main/reels/12/reel.mp4
+https://raw.githubusercontent.com/yakchajum/yak-chaejum-cards/main/reels/12/cover.png
+https://raw.githubusercontent.com/yakchajum/yak-chaejum-cards/main/reels/12/caption.txt
