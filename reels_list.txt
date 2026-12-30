@@ -1,10 +1,5 @@
 AI 약 답변 채점소 @yak.chaejum (릴스 목록)
-확정된 편만 있습니다. 번호가 작은 편부터 게시물과 함께 올립니다. 1~8편은 게시 완료, 9~12편은 예비입니다.
-
-08 우유 마신 뒤 + 변비약
-https://raw.githubusercontent.com/yakchajum/yak-chaejum-cards/main/reels/08/reel.mp4
-https://raw.githubusercontent.com/yakchajum/yak-chaejum-cards/main/reels/08/cover.png
-https://raw.githubusercontent.com/yakchajum/yak-chaejum-cards/main/reels/08/caption.txt
+확정된 예비 편만 있습니다. 번호가 작은 편부터 게시물과 함께 올립니다. 1~8편은 이미 게시 완료되었습니다.
 
 09 면접 전날 + 우황청심원
 https://raw.githubusercontent.com/yakchajum/yak-chaejum-cards/main/reels/09/reel.mp4
